@@ -13,3 +13,7 @@ engineering industry at the same time. The article has a strong individualistic 
 You can feel the author's humor and personality through his words, as if you were his
 friend. He narrows the macro-problem of a depressed market into small details and
 stories. I enjoyed the article overall.
+
+### Comment from James Huang
+
+I also found this article interesting because it honestly reflects many real frustrations in software engineering that are usually hidden behind success stories and technical achievements. The author’s use of humor makes the problems feel more approachable, while still pointing out serious issues such as burnout, unrealistic expectations, and the emotional cost of long-term software work.
